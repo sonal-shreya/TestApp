@@ -14,12 +14,13 @@
                 Console.WriteLine("2. Subtraction");
                 Console.WriteLine("3. Multiplication");
                 Console.WriteLine("4. Division");
-                Console.WriteLine("5. Exit");
-                Console.Write("Choose an option (1-5): ");
+                Console.WriteLine("5. Square Root");
+                Console.WriteLine("6. Exit");
+                Console.Write("Choose an option (1-6): ");
 
                 string choice = Console.ReadLine();
 
-                if (choice == "5")
+                if (choice == "6")
                 {
                     running = false;
                     Console.WriteLine("Exiting the calculator. Goodbye!");
@@ -60,6 +61,19 @@
                             else
                             {
                                 Console.WriteLine("Error: Division by zero is not allowed.");
+                            }
+                            break;
+                        case "5":
+                            Console.Write("Enter a number: ");
+                            double num = Convert.ToDouble(Console.ReadLine());
+                            if (num >= 0)
+                            {
+                                double sqrt = Math.Sqrt(num);
+                                Console.WriteLine($"Square root of {num} = {sqrt}");
+                            }
+                            else
+                            {
+                                Console.WriteLine("Error: Cannot calculate square root of a negative number.");
                             }
                             break;
 
